@@ -69,7 +69,7 @@ window.CONTENT = {
     ],
     journey: [
       { year: "2026", kind: "project", title: { es: "Producto con IA", en: "Products with AI" }, text: { es: "MakerHub, GrantHub y CV Studio", en: "MakerHub, GrantHub and CV Studio" } },
-      { year: "2026", kind: "study", title: { es: "IA, Power BI y transformación digital", en: "AI, Power BI and digital transformation" }, text: { es: "Ironhack, San Valero y FEMPA. En curso: gestión de proyectos europeos (Yeseuropa)", en: "Ironhack, San Valero and FEMPA. In progress: European project management (Yeseuropa)" } },
+      { year: "2026", kind: "study", title: { es: "Gestión de proyectos europeos, IA, Power BI y transformación digital", en: "European project management, AI, Power BI and digital transformation" }, text: { es: "Ironhack, San Valero, FEMPA y Yeseuropa", en: "Ironhack, San Valero, FEMPA and Yeseuropa" } },
       { year: { es: "2023–hoy", en: "2023–now" }, kind: "work", title: "GGTech Entertainment", text: { es: "Project Manager de software, IA y XR", en: "Project Manager for software, AI and XR" }, now: true },
       { year: "2023", kind: "work", title: "VKind", text: { es: "Copywriter en una startup de Estados Unidos", en: "Copywriter at a US startup" } },
       { year: "2022–23", kind: "work", title: "Diputación de Alicante", text: { es: "Exposiciones, subvenciones y MUSEUM-NEXT", en: "Exhibitions, grants and MUSEUM-NEXT" } },
@@ -454,7 +454,7 @@ window.CONTENT = {
     { title: { es: "Grado en Humanidades", en: "Bachelor's in Humanities" }, org: { es: "Universidad de Alicante", en: "University of Alicante" }, year: "2014–2018" },
   ],
   certificates: [
-    { title: { es: "Gestión de proyectos europeos", en: "European project management" }, org: "Yeseuropa", year: { es: "en curso", en: "in progress" } },
+    { title: { es: "Gestión de proyectos europeos", en: "European project management" }, org: "Yeseuropa", year: "2026" },
     { title: { es: "Transformación digital: agentes del cambio", en: "Digital transformation: agents of change" }, org: "FEMPA", year: "2026" },
     { title: { es: "Inteligencia artificial", en: "Artificial intelligence" }, org: "Ironhack", year: "2026" },
     { title: "Business Intelligence con Power BI", org: "San Valero", year: "2026" },
